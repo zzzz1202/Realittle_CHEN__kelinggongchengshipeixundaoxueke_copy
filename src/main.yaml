@@ -1,0 +1,53 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 课程导入
+  
+  背景颜色: 白 
+
+  内容:
+  
+    
+    
+      -   图片: https://static.cleword.cn/uploads/488d04a9/_hJ9dDgY_HxhPHp69SJnb.webp.png
+        
+
+      - 图文:
+          文本: |
+            ###欢迎来到
+            ###课灵工程师初级训练营~
+           
+            
+            <点击屏幕可进入下一页>
+
+          图片: https://static.cleword.cn/uploads/488d04a9/k0oXQlEAcjfs0fjUt9TYC.webp.png
+
+          
+          
+      
+      
+      - 图文:
+          文本: |
+            ###课灵工程师是什么？
+     
+          图片: https://static.cleword.cn/uploads/488d04a9/updW-5b4Z9s2Zd91Rif9F.webp.png
+      - 图文:
+          文本: |
+            ###能获得什么方法和技能？
+           
+          图片: https://static.cleword.cn/uploads/488d04a9/GrXivUJ8fdS56aqpuHmZd.webp.png
+      
+      - 图文:
+          文本: |
+            ###课程具体怎么安排？
+    
+          图片: https://static.cleword.cn/uploads/488d04a9/OKclxZ7d4V8LoWH9KDTBg.webp.png
+      
+      
+
+      - 文本: 
+            |
+            ##现在就开始了解吧~💃
+      - 调用: 01过渡
+
+         
